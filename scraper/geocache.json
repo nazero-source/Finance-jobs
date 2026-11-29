@@ -1507,6 +1507,13 @@
 "lat": 42.2405,
 "lon": -74.3654
 },
+"Lille": {
+"cc": "FR",
+"city": "Lille",
+"country": "France",
+"lat": 50.6366,
+"lon": 3.0635
+},
 "Lincoln, NE": {
 "cc": "US",
 "city": "Lincoln",

@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-28T05:24Z",
- "count": 388,
- "new_today": 31,
+ "generated": "2026-11-29T05:27Z",
+ "count": 377,
+ "new_today": 14,
  "sources": {
   "Workday · Sagard · sagardcareers": {
    "fetched": 34,
@@ -11,17 +11,17 @@
   "Workday · Rothschild & Co · RothschildAndCo_Lateral": {
    "fetched": 111,
    "error": null,
-   "seconds": 5.6
+   "seconds": 5.1
   },
   "Workday · Rand Merchant Bank · FRB": {
-   "fetched": 88,
+   "fetched": 86,
    "error": null,
-   "seconds": 47.0
+   "seconds": 46.1
   },
   "Workday · Morgan Stanley · External": {
-   "fetched": 578,
+   "fetched": 579,
    "error": null,
-   "seconds": 75.2
+   "seconds": 80.3
   },
   "Workday · Bank of America · Lateral-US": {
    "fetched": 501,
@@ -29,104 +29,104 @@
    "seconds": 32.9
   },
   "Workday · Citi · 2": {
-   "fetched": 1746,
+   "fetched": 1723,
    "error": null,
-   "seconds": 212.0
+   "seconds": 211.7
   },
   "Workday · Barclays · External_Career_Site_Barclays": {
-   "fetched": 395,
+   "fetched": 391,
    "error": null,
-   "seconds": 62.8
+   "seconds": 60.2
   },
   "Workday · Deutsche Bank · DBWebsite": {
-   "fetched": 866,
+   "fetched": 867,
    "error": null,
-   "seconds": 162.7
+   "seconds": 157.4
   },
   "Workday · Wells Fargo · WellsFargoJobs": {
-   "fetched": 580,
+   "fetched": 560,
    "error": null,
-   "seconds": 89.4
+   "seconds": 86.6
   },
   "Workday · RBC Capital Markets · RBCGLOBAL1": {
-   "fetched": 414,
+   "fetched": 411,
    "error": null,
-   "seconds": 50.8
+   "seconds": 50.1
   },
   "Workday · TD Securities · TD_Bank_Careers": {
-   "fetched": 963,
+   "fetched": 954,
    "error": null,
-   "seconds": 187.3
+   "seconds": 170.8
   },
   "Workday · BMO Capital Markets · External": {
-   "fetched": 491,
+   "fetched": 485,
    "error": null,
-   "seconds": 105.3
+   "seconds": 100.3
   },
   "Workday · CIBC Capital Markets · search": {
-   "fetched": 515,
+   "fetched": 509,
    "error": null,
-   "seconds": 115.5
+   "seconds": 108.6
   },
   "Workday · Mizuho · MizuhoAmericas": {
    "fetched": 113,
    "error": null,
-   "seconds": 48.3
+   "seconds": 50.7
   },
   "Workday · MUFG · MUFG-Careers": {
-   "fetched": 626,
+   "fetched": 621,
    "error": null,
-   "seconds": 167.3
+   "seconds": 146.9
   },
   "Workday · Santander · SantanderCareers": {
-   "fetched": 463,
+   "fetched": 442,
    "error": null,
-   "seconds": 131.9
+   "seconds": 135.0
   },
   "Workday · ING · ICSGBLCOR": {
-   "fetched": 345,
+   "fetched": 343,
    "error": null,
-   "seconds": 45.8
+   "seconds": 44.1
   },
   "Workday · Lloyds Banking Group · LBG_Careers": {
-   "fetched": 72,
+   "fetched": 70,
    "error": null,
-   "seconds": 63.6
+   "seconds": 64.4
   },
   "Workday · Raymond James · RaymondJamesCareers": {
    "fetched": 277,
    "error": null,
-   "seconds": 48.7
+   "seconds": 47.5
   },
   "Workday · BlackRock · BlackRock_Professional": {
    "fetched": 214,
    "error": null,
-   "seconds": 27.4
+   "seconds": 21.4
   },
   "Workday · Houlihan Lokey · Campus": {
    "fetched": 46,
    "error": null,
-   "seconds": 1.9
+   "seconds": 1.6
   },
   "Workday · Houlihan Lokey · External": {
    "fetched": 0,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.4
   },
   "Workday · PJT Partners · Careers": {
    "fetched": 43,
    "error": null,
-   "seconds": 1.7
+   "seconds": 1.5
   },
   "Workday · Perella Weinberg · PWP_Experienced_Opportunities": {
    "fetched": 4,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.5
   },
   "Workday · Harris Williams · HarrisWilliams": {
    "fetched": 9,
    "error": null,
-   "seconds": 1.3
+   "seconds": 1.0
   },
   "Workday · Guggenheim Partners · Guggenheim_Partners": {
    "fetched": 5,
@@ -136,57 +136,57 @@
   "Workday · Blackstone · Blackstone_Careers": {
    "fetched": 136,
    "error": null,
-   "seconds": 4.1
+   "seconds": 3.8
   },
   "Workday · Blackstone · Blackstone_Campus_Careers": {
    "fetched": 14,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   "Workday · Carlyle · Carlyle": {
    "fetched": 60,
    "error": null,
-   "seconds": 1.7
+   "seconds": 1.6
   },
   "Workday · Brookfield · brookfield": {
    "fetched": 132,
    "error": null,
-   "seconds": 4.5
+   "seconds": 5.1
   },
   "Workday · Apollo · Apollo_Careers": {
    "fetched": 53,
    "error": null,
-   "seconds": 1.8
+   "seconds": 2.4
   },
   "Workday · Bain Capital · External_Public": {
    "fetched": 35,
    "error": null,
-   "seconds": 1.3
+   "seconds": 1.4
   },
   "Workday · Ardian · ArdianCareers": {
-   "fetched": 63,
+   "fetched": 62,
    "error": null,
    "seconds": 3.0
   },
   "Workday · Moelis & Company · Experienced-Hires": {
    "fetched": 27,
    "error": null,
-   "seconds": 1.1
+   "seconds": 1.0
   },
   "Workday · ICG · external_careers": {
    "fetched": 21,
    "error": null,
-   "seconds": 1.3
+   "seconds": 1.2
   },
   "Workday · BBVA · BBVA": {
-   "fetched": 133,
+   "fetched": 130,
    "error": null,
-   "seconds": 61.8
+   "seconds": 60.0
   },
   "Workday · DBS · DBS_Careers": {
-   "fetched": 681,
+   "fetched": 680,
    "error": null,
-   "seconds": 96.8
+   "seconds": 92.7
   },
   "Workday · CDPQ · CDPQ": {
    "fetched": 29,
@@ -201,7 +201,7 @@
   "Workday · Ontario Teachers' · OntarioTeachers_Careers": {
    "fetched": 36,
    "error": null,
-   "seconds": 2.0
+   "seconds": 1.8
   },
   "Workday · Hamilton Lane · search": {
    "fetched": 44,
@@ -216,7 +216,7 @@
   "Workday · Guggenheim Partners · Guggenheim_Careers_Campus": {
    "fetched": 4,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.5
   },
   "Workday · LGT Capital Partners · lgtcpcurrentvacancies": {
    "fetched": 20,
@@ -224,14 +224,14 @@
    "seconds": 0.6
   },
   "Workday · Howden Capital Markets & Advisory · Hyperion_External": {
-   "fetched": 292,
+   "fetched": 291,
    "error": null,
-   "seconds": 75.1
+   "seconds": 74.3
   },
   "Workday · Texas Capital · Careers": {
-   "fetched": 94,
+   "fetched": 93,
    "error": null,
-   "seconds": 23.2
+   "seconds": 24.4
   },
   "Workday · 3i Group · Intern_Career": {
    "fetched": 5,
@@ -241,27 +241,27 @@
   "Workday · Copenhagen Infrastructure Partners · CIP_Careers": {
    "fetched": 6,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.7
   },
   "Workday · Knight Frank Capital Advisory · KF": {
    "fetched": 87,
    "error": null,
-   "seconds": 4.0
+   "seconds": 3.8
   },
   "Workday · M&G Infracapital · mandgprudential": {
-   "fetched": 130,
+   "fetched": 124,
    "error": null,
-   "seconds": 7.1
+   "seconds": 6.7
   },
   "Oracle · J.P. Morgan · CX_1001": {
-   "fetched": 1458,
+   "fetched": 1457,
    "error": null,
-   "seconds": 114.3
+   "seconds": 111.3
   },
   "Oracle · Lazard · CX_1001": {
    "fetched": 94,
    "error": null,
-   "seconds": 2.5
+   "seconds": 2.7
   },
   "Oracle · Lazard · CX_1": {
    "fetched": 40,
@@ -271,7 +271,7 @@
   "Oracle · Lazard · CX_2": {
    "fetched": 54,
    "error": null,
-   "seconds": 1.6
+   "seconds": 1.7
   },
   "Oracle · IFM Investors · CX": {
    "fetched": 19,
@@ -281,17 +281,17 @@
   "Oracle · Jefferies · CX_1": {
    "fetched": 178,
    "error": null,
-   "seconds": 7.0
+   "seconds": 7.3
   },
   "Oracle · Edmond de Rothschild · CX_7001": {
    "fetched": 24,
    "error": null,
-   "seconds": 1.8
+   "seconds": 1.3
   },
   "Goldman Sachs": {
-   "fetched": 336,
+   "fetched": 339,
    "error": null,
-   "seconds": 11.1
+   "seconds": 10.5
   },
   "Greenhouse · TPG": {
    "fetched": 11,
@@ -316,7 +316,7 @@
   "Greenhouse · Lincoln International": {
    "fetched": 42,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Greenhouse · Solomon Partners": {
    "fetched": 0,
@@ -401,12 +401,12 @@
   "Lever · Seaport Global": {
    "fetched": 6,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   "Lever · The Raine Group": {
    "fetched": 1,
    "error": null,
-   "seconds": 0.2
+   "seconds": 3.2
   },
   "Lever · Octopus Energy Generation": {
    "fetched": 149,
@@ -416,27 +416,27 @@
   "Lever · Aeris Partners": {
    "fetched": 7,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   "Lever · D.A. Davidson": {
    "fetched": 42,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.6
   },
   "Lever · HCVT": {
    "fetched": 46,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.7
   },
   "Lever · Harrison Street": {
    "fetched": 9,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.6
   },
   "Lever · CIM Group": {
    "fetched": 51,
    "error": null,
-   "seconds": 0.6
+   "seconds": 1.2
   },
   "Workable · DC Advisory": {
    "fetched": 7,
@@ -459,7 +459,7 @@
    "seconds": 0.1
   },
   "Workable · Interpath Advisory": {
-   "fetched": 102,
+   "fetched": 104,
    "error": null,
    "seconds": 0.1
   },
@@ -476,17 +476,17 @@
   "Recruitee · Green Giraffe": {
    "fetched": 1,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.3
   },
   "Recruitee · Apax Partners": {
    "fetched": 3,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.6
   },
   "Recruitee · IK Partners": {
    "fetched": 2,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.3
   },
   "Recruitee · Egeria": {
    "fetched": 2,
@@ -496,17 +496,17 @@
   "Recruitee · PAI Partners": {
    "fetched": 7,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.9
   },
   "Recruitee · BC Partners": {
    "fetched": 2,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.3
   },
   "Recruitee · Eight Advisory": {
    "fetched": 69,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.4
   },
   "SmartRecruiters · Tikehau Capital": {
    "fetched": 1,
@@ -516,7 +516,7 @@
   "SmartRecruiters · Capza": {
    "fetched": 1,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "SmartRecruiters · TA Associates": {
    "fetched": 1,
@@ -546,12 +546,12 @@
   "Personio · Clearwater International": {
    "fetched": 7,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.7
   },
   "Personio · Carlsquare": {
    "fetched": 8,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.7
   },
   "Personio · Oaklins": {
    "fetched": 0,
@@ -561,12 +561,12 @@
   "Personio · Pava Partners": {
    "fetched": 5,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Personio · DUBAG": {
    "fetched": 1,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.5
   },
   "Personio · Rautenberg & Company": {
    "fetched": 3,
@@ -576,42 +576,42 @@
   "Personio · Capital Corporate Finance": {
    "fetched": 4,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.7
   },
   "Personio · Prime Capital": {
    "fetched": 1,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.1
   },
   "Personio · HQ Capital": {
    "fetched": 2,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.6
   },
   "Teamtailor · Kepler Cheuvreux": {
    "fetched": 3,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   "Teamtailor · Antin Infrastructure Partners": {
    "fetched": 1,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   "Teamtailor · CFG Bank": {
    "fetched": 0,
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "seconds": 10.3
+   "seconds": 10.2
   },
   "Teamtailor · Photosol": {
    "fetched": 12,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.8
   },
   "Teamtailor · CVE": {
    "fetched": 20,
    "error": null,
-   "seconds": 1.6
+   "seconds": 0.3
   },
   "Teamtailor · Zenobe": {
    "fetched": 22,
@@ -621,12 +621,12 @@
   "Teamtailor · Technique Solaire": {
    "fetched": 37,
    "error": null,
-   "seconds": 1.7
+   "seconds": 0.4
   },
   "Teamtailor · BDO France (Advance Capital)": {
    "fetched": 100,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.5
   },
   "Pinpoint · Marathon Capital": {
    "fetched": 2,
@@ -641,17 +641,17 @@
   "JazzHR · CrossBoundary": {
    "fetched": 21,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   "SuccessFactors · AIIB": {
    "fetched": 0,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.7
   },
   "SuccessFactors · Africa Finance Corporation": {
    "fetched": 0,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.7
   },
   "SuccessFactors · EBRD": {
    "fetched": 46,
@@ -661,17 +661,17 @@
   "Cornerstone · World Bank Group / IFC": {
    "fetched": 83,
    "error": null,
-   "seconds": 4.6
+   "seconds": 4.4
   },
   "SuccessFactors · IDB / IDB Invest": {
-   "fetched": 24,
+   "fetched": 23,
    "error": null,
-   "seconds": 1.4
+   "seconds": 1.7
   },
   "SuccessFactors · FMO": {
    "fetched": 3,
    "error": null,
-   "seconds": 3.3
+   "seconds": 3.2
   },
   "Avature · Macquarie": {
    "fetched": 8,
@@ -684,9 +684,9 @@
    "seconds": 1.3
   },
   "Dogfinance (BNP Paribas, Société Générale, EY, AFD…)": {
-   "fetched": 164,
+   "fetched": 161,
    "error": null,
-   "seconds": 53.5
+   "seconds": 54.0
   },
   "BambooHR · Panmure Liberum": {
    "fetched": 2,
@@ -696,7 +696,7 @@
   "BambooHR · Summa Equity": {
    "fetched": 1,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.7
   },
   "BambooHR · Stone Point Capital": {
    "fetched": 5,
@@ -716,7 +716,7 @@
   "BambooHR · InfraRed Capital Partners": {
    "fetched": 1,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.6
   },
   "BambooHR · Bluefield": {
    "fetched": 2,
@@ -744,19 +744,19 @@
    "seconds": 0.1
   },
   "Eightfold · HSBC": {
-   "fetched": 789,
+   "fetched": 781,
    "error": null,
-   "seconds": 121.2
+   "seconds": 75.2
   },
   "Site carrière · Crédit Agricole CIB": {
    "fetched": 250,
    "error": null,
-   "seconds": 4.4
+   "seconds": 4.8
   },
   "Agrégateur · Jooble": {
    "fetched": 4400,
    "error": null,
-   "seconds": 65.2
+   "seconds": 61.8
   },
   "Pages carrière · veille": {
    "fetched": 20,
@@ -764,19 +764,19 @@
    "seconds": 0
   },
   "Agrégateurs · vérification": {
-   "fetched": 150,
+   "fetched": 149,
    "error": null,
    "seconds": 0,
    "stats": {
     "direct": 0,
-    "board": 8,
-    "unverified": 98,
-    "dropped_old": 17,
-    "dropped_agency": 19,
-    "dropped_dup": 8
+    "board": 9,
+    "unverified": 89,
+    "dropped_old": 19,
+    "dropped_agency": 25,
+    "dropped_dup": 7
    }
   }
  },
- "geocoding_calls": 2,
- "duration_s": 693
+ "geocoding_calls": 1,
+ "duration_s": 621
 }
