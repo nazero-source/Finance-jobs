@@ -128,6 +128,13 @@
 "lat": 33.7545,
 "lon": -84.3898
 },
+"Atlanta, GA – U.S., United States": {
+"cc": "US",
+"city": "Atlanta",
+"country": "United States",
+"lat": 33.7545,
+"lon": -84.3898
+},
 "Atlanta, GA, USA, United States": null,
 "Atlanta, GA, United States": {
 "cc": "US",
@@ -358,6 +365,13 @@
 "lat": 43.2345,
 "lon": -0.2817
 },
+"Boston": {
+"cc": "US",
+"city": "Boston",
+"country": "United States",
+"lat": 42.3588,
+"lon": -71.0578
+},
 "Boston , United States, MA": {
 "cc": "US",
 "city": "Howell Township",
@@ -459,6 +473,13 @@
 "lat": 35.2272,
 "lon": -80.8431
 },
+"CITY OF LONDON, United Kingdom": {
+"cc": "GB",
+"city": "City of London",
+"country": "United Kingdom",
+"lat": 51.5156,
+"lon": -0.092
+},
 "CORSO VITTORIO EMANUELE II, 9 MILAN": {
 "cc": "IT",
 "city": "Milan",
@@ -483,6 +504,7 @@
 "lon": -114.0575
 },
 "Cambpell Mithu , United States": null,
+"Cambpell Mithu, United States": null,
 "Canada": {
 "cc": "CA",
 "city": "Canada",
@@ -585,6 +607,13 @@
 },
 "Chennai, DLF IT Park, India": null,
 "Chicago Illinois United States, United States": null,
+"Chicago Illinois, United States": {
+"cc": "US",
+"city": "Chicago",
+"country": "United States",
+"lat": 41.9688,
+"lon": -87.6916
+},
 "Chicago, 190 South LaSalle Street, United States": {
 "cc": "US",
 "city": "Chicago",
@@ -593,6 +622,13 @@
 "lon": -87.633
 },
 "Chicago, IL": {
+"cc": "US",
+"city": "Chicago",
+"country": "United States",
+"lat": 41.8756,
+"lon": -87.6244
+},
+"Chicago, IL – U.S., United States": {
 "cc": "US",
 "city": "Chicago",
 "country": "United States",
@@ -1581,6 +1617,13 @@
 "lon": -0.1278
 },
 "Los Angeles California United States, United States": null,
+"Los Angeles California, United States": {
+"cc": "US",
+"city": "Palmdale",
+"country": "United States",
+"lat": 34.6257,
+"lon": -118.0826
+},
 "Los Angeles, CA": {
 "cc": "US",
 "city": "Los Angeles",
@@ -1623,6 +1666,13 @@
 "country": "Luxembourg",
 "lat": 49.6113,
 "lon": 6.1298
+},
+"Lyon": {
+"cc": "FR",
+"city": "Lyon",
+"country": "France",
+"lat": 45.7578,
+"lon": 4.832
 },
 "Lyon, France": {
 "cc": "FR",
@@ -2453,6 +2503,13 @@
 "lat": 37.5385,
 "lon": -77.4343
 },
+"Richmond, VA – U.S., United States": {
+"cc": "US",
+"city": "Richmond",
+"country": "United States",
+"lat": 37.5385,
+"lon": -77.4343
+},
 "Ridgecrest, CA": {
 "cc": "US",
 "city": "Ridgecrest",
@@ -2522,6 +2579,13 @@
 "country": "Sweden",
 "lat": 59.3251,
 "lon": 18.0711
+},
+"SYDNEY, Australia": {
+"cc": "AU",
+"city": "Sydney",
+"country": "Australia",
+"lat": -33.8698,
+"lon": 151.2083
 },
 "Saint Louis, MO": {
 "cc": "US",
@@ -2608,6 +2672,13 @@
 "lon": -105.9368
 },
 "San Francisco California United States, United States": null,
+"San Francisco California, United States": {
+"cc": "US",
+"city": "San Francisco",
+"country": "United States",
+"lat": 37.7819,
+"lon": -122.4181
+},
 "San Francisco, CA": {
 "cc": "US",
 "city": "San Francisco",
@@ -2769,6 +2840,7 @@
 "lat": 1.2899,
 "lon": 103.8519
 },
+"Sixpoint Partners": null,
 "Slovakia": {
 "cc": "SK",
 "city": "Slovakia",
@@ -2975,6 +3047,13 @@
 "lat": 27.945,
 "lon": -82.4583
 },
+"Tampa, Florida, United States": {
+"cc": "US",
+"city": "Tampa",
+"country": "United States",
+"lat": 27.945,
+"lon": -82.4583
+},
 "Tel Aviv Israel": {
 "cc": "IL",
 "city": "Tel-Aviv",
@@ -2995,6 +3074,13 @@
 "country": "United States",
 "lat": 33.4255,
 "lon": -111.94
+},
+"The Woodlands, TX": {
+"cc": "US",
+"city": "The Woodlands",
+"country": "United States",
+"lat": 30.1734,
+"lon": -95.5047
 },
 "Tokyo, Japan": {
 "cc": "JP",
@@ -3152,6 +3238,13 @@
 "country": "United States",
 "lat": 33.2021,
 "lon": -117.2425
+},
+"WASHINGTON DC, United States": {
+"cc": "US",
+"city": "Washington",
+"country": "United States",
+"lat": 38.8951,
+"lon": -77.0364
 },
 "Warszawa, Mazowieckie, Poland": {
 "cc": "PL",
