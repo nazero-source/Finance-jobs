@@ -259,6 +259,13 @@
 "lon": 116.3913
 },
 "Belfast, Bedford Street, United Kingdom": null,
+"Belgique": {
+"cc": "BE",
+"city": "Belgique",
+"country": "Belgium",
+"lat": 50.6403,
+"lon": 4.6667
+},
 "Belgium": {
 "cc": "BE",
 "city": "Belgium",
