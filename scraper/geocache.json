@@ -613,6 +613,13 @@
 "lon": -78.4767
 },
 "Chennai, DLF IT Park, India": null,
+"Chevy Chase, MD": {
+"cc": "US",
+"city": "Chevy Chase",
+"country": "United States",
+"lat": 38.9814,
+"lon": -77.0849
+},
 "Chicago Illinois United States, United States": null,
 "Chicago Illinois, United States": {
 "cc": "US",
