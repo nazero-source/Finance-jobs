@@ -750,6 +750,13 @@
 "lat": 41.4997,
 "lon": -81.6937
 },
+"Clichy, Hauts-de-Seine": {
+"cc": "FR",
+"city": "Clichy",
+"country": "France",
+"lat": 48.9026,
+"lon": 2.3055
+},
 "Cluses, Haute-Savoie": {
 "cc": "FR",
 "city": "Cluses",
@@ -949,6 +956,13 @@
 "country": "United States",
 "lat": 34.1591,
 "lon": -118.5016
+},
+"Essonne (91)": {
+"cc": "FR",
+"city": "Châtillon-Coligny",
+"country": "France",
+"lat": 47.8132,
+"lon": 2.8751
 },
 "Estevan, Saskatchewan, Canada": {
 "cc": "CA",
