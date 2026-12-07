@@ -316,6 +316,13 @@
 "lat": 52.4949,
 "lon": -1.8518
 },
+"Boca Raton, FL": {
+"cc": "US",
+"city": "Boca Raton",
+"country": "United States",
+"lat": 26.3587,
+"lon": -80.0831
+},
 "Bogota Colombia": {
 "cc": "CO",
 "city": "Bogota",
@@ -636,6 +643,13 @@
 "lon": -87.633
 },
 "Chicago, IL": {
+"cc": "US",
+"city": "Chicago",
+"country": "United States",
+"lat": 41.8756,
+"lon": -87.6244
+},
+"Chicago, IL – U.S.": {
 "cc": "US",
 "city": "Chicago",
 "country": "United States",
@@ -1912,6 +1926,13 @@
 "lat": 25.7742,
 "lon": -80.1936
 },
+"Milan": {
+"cc": "IT",
+"city": "Milan",
+"country": "Italy",
+"lat": 45.4642,
+"lon": 9.1896
+},
 "Milan Milano Italy": {
 "cc": "IT",
 "city": "Milan",
@@ -2159,6 +2180,13 @@
 "lon": 2.2696
 },
 "New York": {
+"cc": "US",
+"city": "New York",
+"country": "United States",
+"lat": 40.7127,
+"lon": -74.006
+},
+"New York City, NY – U.S.": {
 "cc": "US",
 "city": "New York",
 "country": "United States",
@@ -2525,6 +2553,13 @@
 "lon": -77.4343
 },
 "Richmond, VA": {
+"cc": "US",
+"city": "Richmond",
+"country": "United States",
+"lat": 37.5385,
+"lon": -77.4343
+},
+"Richmond, VA – U.S.": {
 "cc": "US",
 "city": "Richmond",
 "country": "United States",
