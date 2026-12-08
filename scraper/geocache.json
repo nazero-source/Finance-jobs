@@ -100,6 +100,13 @@
 "lat": 52.3731,
 "lon": 4.8925
 },
+"Amsterdam, North Holland, Netherlands": {
+"cc": "NL",
+"city": "Amsterdam",
+"country": "Netherlands",
+"lat": 52.3731,
+"lon": 4.8925
+},
 "Amsterdam, Pays-Bas": {
 "cc": "NL",
 "city": "Amsterdam",
@@ -122,6 +129,13 @@
 "lon": 23.7348
 },
 "Atlanta, GA": {
+"cc": "US",
+"city": "Atlanta",
+"country": "United States",
+"lat": 33.7545,
+"lon": -84.3898
+},
+"Atlanta, GA – U.S.": {
 "cc": "US",
 "city": "Atlanta",
 "country": "United States",
@@ -715,6 +729,13 @@
 "lat": 39.1013,
 "lon": -84.5127
 },
+"City of London, Greater London": {
+"cc": "GB",
+"city": "City of London",
+"country": "United Kingdom",
+"lat": 51.5156,
+"lon": -0.092
+},
 "Ciudad Autónoma de Buenos Aires, Argentina": {
 "cc": "AR",
 "city": "Autonomous City of Buenos Aires",
@@ -813,6 +834,13 @@
 "country": "Mexico",
 "lat": 19.4326,
 "lon": -99.1332
+},
+"Dallas": {
+"cc": "US",
+"city": "Dallas",
+"country": "United States",
+"lat": 32.7763,
+"lon": -96.7969
 },
 "Dallas, TX": {
 "cc": "US",
