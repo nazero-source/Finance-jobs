@@ -576,6 +576,13 @@
 "lat": 22.2847,
 "lon": 114.158
 },
+"Central, Hong Kong Island, Hong Kong": {
+"cc": "CN",
+"city": "Hong Kong",
+"country": "China",
+"lat": 22.2818,
+"lon": 114.1583
+},
 "Central, Singapore Country": {
 "cc": "SG",
 "city": "Singapore",
@@ -877,6 +884,13 @@
 "country": "United States",
 "lat": 39.7392,
 "lon": -104.9849
+},
+"Docklands, Greater London": {
+"cc": "GB",
+"city": "Greater London",
+"country": "United Kingdom",
+"lat": 51.5076,
+"lon": -0.0239
 },
 "Doha, Ad Dawhah, Qatar": null,
 "Dollard-des-Ormeaux, Québec, Canada": {
@@ -1882,6 +1896,13 @@
 "lat": -37.8142,
 "lon": 144.9632
 },
+"Melbourne, FL": {
+"cc": "US",
+"city": "Melbourne",
+"country": "United States",
+"lat": 28.0785,
+"lon": -80.6078
+},
 "Mendota Heights, MN": {
 "cc": "US",
 "city": "Mendota Heights",
@@ -2186,6 +2207,13 @@
 "lat": 47.2186,
 "lon": -1.5541
 },
+"Nashville, TN": {
+"cc": "US",
+"city": "Nashville",
+"country": "United States",
+"lat": 36.1623,
+"lon": -86.7743
+},
 "Nashville, TN, United States": {
 "cc": "US",
 "city": "Nashville",
@@ -2473,6 +2501,13 @@
 "country": "United States",
 "lat": 33.0137,
 "lon": -96.6925
+},
+"Portage, MI": {
+"cc": "US",
+"city": "Portage",
+"country": "United States",
+"lat": 42.2012,
+"lon": -85.58
 },
 "Portsmouth, NH": {
 "cc": "US",
