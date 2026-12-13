@@ -533,6 +533,13 @@
 },
 "Cambpell Mithu , United States": null,
 "Cambpell Mithu, United States": null,
+"Cambridgeshire": {
+"cc": "GB",
+"city": "England",
+"country": "United Kingdom",
+"lat": 52.3729,
+"lon": -0.0449
+},
 "Canada": {
 "cc": "CA",
 "city": "Canada",
@@ -812,6 +819,13 @@
 "country": "Germany",
 "lat": 50.9384,
 "lon": 6.96
+},
+"Colorado Springs, CO": {
+"cc": "US",
+"city": "Colorado Springs",
+"country": "United States",
+"lat": 38.834,
+"lon": -104.8253
 },
 "Columbus, OH": {
 "cc": "US",
@@ -2882,6 +2896,13 @@
 "country": "Brazil",
 "lat": -23.5507,
 "lon": -46.6334
+},
+"Saratoga Springs, NY": {
+"cc": "US",
+"city": "City of Saratoga Springs",
+"country": "United States",
+"lat": 43.0822,
+"lon": -73.7854
 },
 "Saudi Arabia": {
 "cc": "SA",
