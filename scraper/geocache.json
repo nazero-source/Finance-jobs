@@ -65,6 +65,13 @@
 "lat": 24.6389,
 "lon": 46.716
 },
+"Alexandria, VA": {
+"cc": "US",
+"city": "Alexandria",
+"country": "United States",
+"lat": 38.8051,
+"lon": -77.047
+},
 "Algiers, Algeria": {
 "cc": "DZ",
 "city": "Algiers",
@@ -1358,6 +1365,13 @@
 "lat": 29.7589,
 "lon": -95.3677
 },
+"Huntsville, AL": {
+"cc": "US",
+"city": "Huntsville",
+"country": "United States",
+"lat": 34.7298,
+"lon": -86.5859
+},
 "Hyderabad, India": {
 "cc": "IN",
 "city": "Hyderabad",
@@ -2344,6 +2358,13 @@
 "country": "United States",
 "lat": 39.9868,
 "lon": -75.4008
+},
+"Norfolk, VA": {
+"cc": "US",
+"city": "Norfolk",
+"country": "United States",
+"lat": 36.8494,
+"lon": -76.29
 },
 "North Andover, MA, United States": {
 "cc": "US",
