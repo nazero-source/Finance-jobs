@@ -990,7 +990,7 @@
 "url": "https://www.cip.com/careers/vacancies/",
 "email": "",
 "note": "",
-"jobs": 0,
+"jobs": 1,
 "auto": true
 },
 {
@@ -1627,7 +1627,7 @@
 "url": "https://recrutement.bdo.fr/",
 "email": "",
 "note": "Intégré à BDO France : offres suivies via recrutement.bdo.fr",
-"jobs": 3,
+"jobs": 2,
 "auto": true
 },
 {
@@ -2691,7 +2691,7 @@
 "url": "https://www.bnpparibas-am.com/en/why-join-us/",
 "email": "",
 "note": "",
-"jobs": 6,
+"jobs": 4,
 "auto": false,
 "watch": {
 "checked": "2026-12-16",

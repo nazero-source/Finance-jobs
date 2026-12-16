@@ -1263,6 +1263,13 @@
 "lat": 53.5502,
 "lon": 10.0013
 },
+"Hamburg, Germany": {
+"cc": "DE",
+"city": "Hamburg",
+"country": "Germany",
+"lat": 53.5502,
+"lon": 10.0013
+},
 "Harris Williams": {
 "cc": "AU",
 "city": "Williams",
