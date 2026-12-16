@@ -248,8 +248,12 @@ def main():
     if failed:
         kept_ids = {x["id"] for x in jobs}
         failed_employers = {lbl.split(" · ")[1] if " · " in lbl else lbl for lbl in failed}
+        fresh_limit = (dt.date.today() - dt.timedelta(days=30)).isoformat()
         for p in prev.values():
-            if p["id"] not in kept_ids and p["employer"] in failed_employers:
+            # une source en panne : on garde ses offres encore récentes, pas les vieilles (sinon le site se fige)
+            recent = (p.get("posted") or "")[:10] >= fresh_limit if p.get("posted") else p.get("first_seen", "") >= fresh_limit
+            if p["id"] not in kept_ids and p["employer"] in failed_employers and recent:
+                p["stale"] = True
                 c = classify(p["title"], p.get("desc", ""), p.get("employer_type", "bank"))
                 if c:
                     p.update(c)

@@ -316,6 +316,7 @@ window.FJR.matchScore = matchScore;
 Object.assign(window.FJR, { isNewForMe, matchWhy, updatedText, toggleTrack: (j, st) => toggleTrack(j, st) });
 
 function verifHtml(j) {
+  if (j.stale) return `<span class="unverified" title="Le site carrière de cet employeur n'a pas répondu au robot aujourd'hui : l'offre date de la dernière lecture réussie, vérifie qu'elle est toujours ouverte">à revérifier</span>`;
   if (j.verified === "site carrière") return `<span class="verified" title="Offre retrouvée sur le site carrière de l'employeur : le lien mène directement à la candidature">✔ lien direct</span>`;
   if (j.verified === "") return `<span class="unverified" title="Offre trouvée via un agrégateur, absente des sites carrière lisibles par le robot : vérifie qu'elle est toujours ouverte avant de postuler">via agrégateur</span>`;
   return "";

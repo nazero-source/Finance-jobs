@@ -6,19 +6,56 @@ UA = {"User-Agent": "Mozilla/5.0 (finance-jobs-radar)", "Accept": "application/j
 TODAY = dt.date.today()
 
 
+import threading
+_WD_LOCK, _WD_LAST = threading.Lock(), [0.0]
+WD_INTERVAL = 0.6          # Workday limite le débit par adresse : une requête toutes les 0,6 s, toutes banques confondues
+
+
+def _throttle(url):
+    if "myworkday" not in url and "/wday/cxs/" not in url:
+        return
+    with _WD_LOCK:
+        wait = _WD_LAST[0] + WD_INTERVAL - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _WD_LAST[0] = time.time()
+
+
+_WD_429 = {}               # hôte Workday -> nombre de refus « trop de requêtes » d'affilée
+
+
 def http(url, data=None, timeout=30, tries=4):
+    host = urllib.parse.urlparse(url).netloc
+    wd = "/wday/cxs/" in url
+    if wd and _WD_429.get(host, 0) >= 3:      # hôte qui nous refuse : inutile d'insister pendant ce passage
+        raise urllib.error.HTTPError(url, 429, "Workday refuse les requêtes (passage suivant)", None, None)
+    if wd:
+        tries = 3
     headers = dict(UA)
     if data is not None:
         headers["Content-Type"] = "application/json"
         data = json.dumps(data).encode()
     for attempt in range(tries):
         try:
+            _throttle(url)
             req = urllib.request.Request(url, data=data, headers=headers)
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                return json.load(r)
+                res = json.load(r)
+                if wd:
+                    _WD_429[host] = 0
+                return res
         except urllib.error.HTTPError as e:
+            if e.code == 429 and wd:
+                _WD_429[host] = _WD_429.get(host, 0) + 1
             if e.code not in (429, 500, 502, 503, 504) or attempt == tries - 1:
                 raise
+            if e.code == 429:      # trop de requêtes : on attend ce que le serveur demande (ou de plus en plus longtemps)
+                try:
+                    ra = int(e.headers.get("Retry-After") or 0)
+                except ValueError:
+                    ra = 0
+                time.sleep(min(30, ra or 8 * (attempt + 1)))
+                continue
         except (urllib.error.URLError, ConnectionError, TimeoutError, OSError):
             if attempt == tries - 1:
                 raise
@@ -45,6 +82,9 @@ def job(**kw):
 
 
 # ---------------- Workday ----------------
+# Recherches Workday : peu nombreuses mais larges (chaque recherche coûte plusieurs requêtes)
+WD_TERMS = ["intern", "internship", "analyst", "summer analyst", "graduate", "stage", "stagiaire", "alternance", "VIE",
+            "M&A", "investment banking", "private equity", "infrastructure", "project finance", "leveraged finance", "capital markets"]
 def _wd_posted(s):
     if not s:
         return None
@@ -62,11 +102,18 @@ def _wd_posted(s):
 def workday(name, etype, host, tenant, site, mode):
     api = f"https://{host}/wday/cxs/{tenant}/{site}"
     seen, out = set(), []
-    terms = [""] if mode == "all" else SEARCH_TERMS
+    terms = [""] if mode == "all" else WD_TERMS
+    errors = 0
     for term in terms:
-        offset, maxn, total = 0, (400 if mode == "all" else 100), None
+        offset, maxn, total = 0, (400 if mode == "all" else 60), None
         while offset < maxn:
-            d = http(f"{api}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term})
+            try:
+                d = http(f"{api}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term})
+            except Exception:
+                errors += 1
+                if not out and errors >= 3:
+                    raise          # rien du tout : la source est vraiment en panne
+                break              # sinon on garde ce qui a déjà été lu
             posts = d.get("jobPostings") or []
             for p in posts:
                 path = p.get("externalPath")
