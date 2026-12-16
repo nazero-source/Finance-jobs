@@ -172,7 +172,7 @@
 "auto": false,
 "watch": {
 "checked": "2026-12-16",
-"status": "page dynamique (offres chargées par script)",
+"status": "inaccessible (HTTPError)",
 "ats": [],
 "count": 0,
 "new": 0,
@@ -604,7 +604,7 @@
 "url": "https://www.ardian.com/talent",
 "email": "",
 "note": "",
-"jobs": 21,
+"jobs": 0,
 "auto": true
 },
 {
@@ -990,7 +990,7 @@
 "url": "https://www.cip.com/careers/vacancies/",
 "email": "",
 "note": "",
-"jobs": 1,
+"jobs": 0,
 "auto": true
 },
 {
@@ -2691,7 +2691,7 @@
 "url": "https://www.bnpparibas-am.com/en/why-join-us/",
 "email": "",
 "note": "",
-"jobs": 4,
+"jobs": 5,
 "auto": false,
 "watch": {
 "checked": "2026-12-16",
