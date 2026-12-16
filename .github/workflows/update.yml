@@ -67,3 +67,9 @@ jobs:
           path: docs
       - id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # GitHub échoue parfois à retrouver l'archive du site : on attend et on réessaie une fois
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
