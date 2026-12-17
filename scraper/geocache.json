@@ -531,6 +531,13 @@
 "lat": 51.0456,
 "lon": -114.0575
 },
+"Calgary, Alberta": {
+"cc": "CA",
+"city": "Calgary",
+"country": "Canada",
+"lat": 51.0456,
+"lon": -114.0575
+},
 "Calgary, Alberta, Canada": {
 "cc": "CA",
 "city": "Calgary",
@@ -885,6 +892,13 @@
 "lat": 32.7763,
 "lon": -96.7969
 },
+"Dallas, Texas": {
+"cc": "US",
+"city": "Dallas",
+"country": "United States",
+"lat": 32.7763,
+"lon": -96.7969
+},
 "Dallas, United States": {
 "cc": "US",
 "city": "Dallas",
@@ -984,6 +998,13 @@
 "country": "Germany",
 "lat": 51.2254,
 "lon": 6.7763
+},
+"EMEA": {
+"cc": "ID",
+"city": "Emea",
+"country": "Indonesia",
+"lat": -2.3918,
+"lon": 121.523
 },
 "Edinburgh, United Kingdom": {
 "cc": "GB",
@@ -1720,6 +1741,7 @@
 "lat": 51.5074,
 "lon": -0.1278
 },
+"London, GBR": null,
 "London, Greater London, United Kingdom": {
 "cc": "GB",
 "city": "City of London",
@@ -2868,6 +2890,13 @@
 "lat": 37.7879,
 "lon": -122.4075
 },
+"San Francisco, California": {
+"cc": "US",
+"city": "San Francisco",
+"country": "United States",
+"lat": 37.7879,
+"lon": -122.4075
+},
 "San Francisco, California, United States": {
 "cc": "US",
 "city": "San Francisco",
@@ -3309,6 +3338,13 @@
 "lat": 43.6535,
 "lon": -79.3839
 },
+"Toronto, Ontario": {
+"cc": "CA",
+"city": "Toronto",
+"country": "Canada",
+"lat": 43.6535,
+"lon": -79.3839
+},
 "Toronto, Ontario, Canada": {
 "cc": "CA",
 "city": "Toronto",
@@ -3387,6 +3423,13 @@
 "lon": 4.3993
 },
 "Vancouver": {
+"cc": "CA",
+"city": "Vancouver",
+"country": "Canada",
+"lat": 49.2609,
+"lon": -123.114
+},
+"Vancouver, British Columbia": {
 "cc": "CA",
 "city": "Vancouver",
 "country": "Canada",
