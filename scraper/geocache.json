@@ -677,6 +677,13 @@
 "lat": 41.9688,
 "lon": -87.6916
 },
+"Chicago, 190 South LaSalle Street": {
+"cc": "US",
+"city": "Chicago",
+"country": "United States",
+"lat": 41.8798,
+"lon": -87.6326
+},
 "Chicago, 190 South LaSalle Street, United States": {
 "cc": "US",
 "city": "Chicago",
@@ -1358,6 +1365,13 @@
 "lat": 29.7577,
 "lon": -95.3615
 },
+"Houston, 609 Main Street": {
+"cc": "US",
+"city": "Houston",
+"country": "United States",
+"lat": 29.7593,
+"lon": -95.3627
+},
 "Houston, 609 Main Street, United States": {
 "cc": "US",
 "city": "Houston",
@@ -1764,6 +1778,13 @@
 "lat": 51.5074,
 "lon": -0.1278
 },
+"Los Angeles": {
+"cc": "US",
+"city": "Los Angeles",
+"country": "United States",
+"lat": 34.0537,
+"lon": -118.2428
+},
 "Los Angeles California United States, United States": null,
 "Los Angeles California, United States": {
 "cc": "US",
@@ -1853,6 +1874,7 @@
 "lat": 19.055,
 "lon": 72.8692
 },
+"Madison Ave Corp": null,
 "Madison Ave Corp, United States": null,
 "Madison, WI": {
 "cc": "US",
@@ -2059,6 +2081,13 @@
 "country": "Italy",
 "lat": 45.4642,
 "lon": 9.1896
+},
+"Milano Via Turati 25-27": {
+"cc": "IT",
+"city": "Milan",
+"country": "Italy",
+"lat": 45.4734,
+"lon": 9.195
 },
 "Milano Via Turati 25-27, Italy": null,
 "Milwaukee, 411 E Wisconsin Ave Ste 1850, United States": null,
@@ -2321,6 +2350,13 @@
 "lon": -74.006
 },
 "New York, 1 Columbus Circle, United States": null,
+"New York, 745 7th Avenue": {
+"cc": "US",
+"city": "New York",
+"country": "United States",
+"lat": 40.7605,
+"lon": -73.983
+},
 "New York, 745 7th Avenue, United States": {
 "cc": "US",
 "city": "New York",
@@ -2904,6 +2940,13 @@
 "lat": 37.7879,
 "lon": -122.4075
 },
+"San Francisco, Four Embarcadero Center": {
+"cc": "US",
+"city": "San Francisco",
+"country": "United States",
+"lat": 37.7953,
+"lon": -122.3962
+},
 "San Francisco, Four Embarcadero Center, United States": null,
 "San Francisco, United States": {
 "cc": "US",
@@ -3294,6 +3337,7 @@
 "lat": 30.1734,
 "lon": -95.5047
 },
+"Tianjin Exchange Tower 2": null,
 "Tokyo, Japan": {
 "cc": "JP",
 "city": "Tokyo",
@@ -3322,6 +3366,7 @@
 "lat": 43.6535,
 "lon": -79.3839
 },
+"Toronto, Bay Wellington Tower L47": null,
 "Toronto, Bay Wellington Tower L47, Canada": null,
 "Toronto, Canada": {
 "cc": "CA",
@@ -3611,6 +3656,13 @@
 "country": "Switzerland",
 "lat": 47.3867,
 "lon": 8.5182
+},
+"Zürich Uraniastrasse 9": {
+"cc": "CH",
+"city": "Zurich",
+"country": "Switzerland",
+"lat": 47.3742,
+"lon": 8.5394
 },
 "Zürich Uraniastrasse 9, Switzerland": null
 }
