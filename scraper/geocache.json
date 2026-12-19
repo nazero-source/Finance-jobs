@@ -2616,6 +2616,13 @@
 "lat": 42.2012,
 "lon": -85.58
 },
+"Portsmouth, Hampshire": {
+"cc": "GB",
+"city": "Portsmouth",
+"country": "United Kingdom",
+"lat": 50.8221,
+"lon": -1.0678
+},
 "Portsmouth, NH": {
 "cc": "US",
 "city": "Portsmouth",
@@ -3231,6 +3238,13 @@
 "country": "Australia",
 "lat": -33.8698,
 "lon": 151.2083
+},
+"Sèvres, Hauts-de-Seine": {
+"cc": "FR",
+"city": "Sèvres",
+"country": "France",
+"lat": 48.8247,
+"lon": 2.2127
 },
 "TAURUS, Germany": {
 "cc": "DE",
