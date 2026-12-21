@@ -625,6 +625,13 @@
 "lat": 35.9132,
 "lon": -79.0558
 },
+"Charleston, SC": {
+"cc": "US",
+"city": "Charleston",
+"country": "United States",
+"lat": 32.821,
+"lon": -79.9561
+},
 "Charlotte, NC": {
 "cc": "US",
 "city": "Charlotte",
@@ -2236,6 +2243,13 @@
 "country": "Germany",
 "lat": 48.1371,
 "lon": 11.5754
+},
+"Myrtle Point, OR": {
+"cc": "US",
+"city": "Myrtle Point",
+"country": "United States",
+"lat": 43.0636,
+"lon": -124.1393
 },
 "Mérignac, Gironde": {
 "cc": "FR",
