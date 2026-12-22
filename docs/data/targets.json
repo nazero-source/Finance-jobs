@@ -9,7 +9,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -38,7 +38,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -57,7 +57,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -76,7 +76,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -95,7 +95,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -114,7 +114,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (HTTPError)",
 "ats": [],
 "count": 0,
@@ -133,7 +133,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -152,7 +152,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -171,7 +171,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -190,7 +190,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -209,7 +209,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -268,7 +268,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -287,7 +287,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (RemoteDisconnected)",
 "ats": [],
 "count": 0,
@@ -326,7 +326,7 @@
 "jobs": 1,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 3,
@@ -364,7 +364,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -383,7 +383,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -412,7 +412,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -431,7 +431,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -460,7 +460,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (HTTPError)",
 "ats": [],
 "count": 0,
@@ -479,7 +479,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -498,7 +498,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -517,7 +517,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -536,7 +536,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -565,7 +565,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -584,7 +584,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -610,7 +610,7 @@
 "url": "https://www.ardian.com/talent",
 "email": "",
 "note": "",
-"jobs": 9,
+"jobs": 10,
 "auto": true
 },
 {
@@ -623,7 +623,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -642,7 +642,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -661,7 +661,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -680,7 +680,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -709,7 +709,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (RemoteDisconnected)",
 "ats": [],
 "count": 0,
@@ -728,7 +728,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (HTTPError)",
 "ats": [],
 "count": 0,
@@ -747,7 +747,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -766,7 +766,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -785,7 +785,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -804,7 +804,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [
 "greenhouse.io"
@@ -842,7 +842,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -861,7 +861,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (HTTPError)",
 "ats": [],
 "count": 0,
@@ -880,7 +880,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [
 "myworkdayjobs.com"
@@ -901,7 +901,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (HTTPError)",
 "ats": [],
 "count": 0,
@@ -930,7 +930,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -949,7 +949,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -968,7 +968,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [
 "myworkdayjobs.com"
@@ -989,7 +989,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -1018,7 +1018,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -1037,7 +1037,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [
 "smartrecruiters.com"
@@ -1058,7 +1058,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (RemoteDisconnected)",
 "ats": [],
 "count": 0,
@@ -1077,7 +1077,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -1096,7 +1096,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -1115,7 +1115,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -1134,7 +1134,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -1153,7 +1153,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (HTTPError)",
 "ats": [],
 "count": 0,
@@ -1192,7 +1192,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -1221,7 +1221,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (HTTPError)",
 "ats": [],
 "count": 0,
@@ -1240,7 +1240,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -1259,7 +1259,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (HTTPError)",
 "ats": [],
 "count": 0,
@@ -1288,7 +1288,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -1307,7 +1307,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -1326,7 +1326,7 @@
 "jobs": 1,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (HTTPError)",
 "ats": [],
 "count": 0,
@@ -1362,7 +1362,7 @@
 "url": "https://www.rothschildandco.com/en-us/careers/",
 "email": "",
 "note": "Graduate programmes via rothschildandco.tal.net",
-"jobs": 1,
+"jobs": 2,
 "auto": true
 },
 {
@@ -1385,7 +1385,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -1404,7 +1404,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -1423,7 +1423,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -1442,7 +1442,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -1461,7 +1461,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -1480,7 +1480,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -1499,7 +1499,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -1518,7 +1518,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -1537,7 +1537,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -1556,7 +1556,7 @@
 "jobs": 1,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 2,
@@ -1588,7 +1588,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -1607,7 +1607,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -1626,7 +1626,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -1642,7 +1642,7 @@
 "url": "https://recrutement.bdo.fr/",
 "email": "",
 "note": "Intégré à BDO France : offres suivies via recrutement.bdo.fr",
-"jobs": 2,
+"jobs": 3,
 "auto": true
 },
 {
@@ -1655,7 +1655,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -1674,7 +1674,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -1693,7 +1693,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 2,
@@ -1725,7 +1725,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -1744,7 +1744,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -1763,7 +1763,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (HTTPError)",
 "ats": [],
 "count": 0,
@@ -1782,7 +1782,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -1801,7 +1801,7 @@
 "jobs": 1,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 1,
@@ -1827,7 +1827,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -1846,7 +1846,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -1865,7 +1865,7 @@
 "jobs": 1,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 4,
@@ -1909,7 +1909,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -1928,7 +1928,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -1947,7 +1947,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (HTTPError)",
 "ats": [],
 "count": 0,
@@ -1976,7 +1976,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (HTTPError)",
 "ats": [],
 "count": 0,
@@ -1995,7 +1995,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2014,7 +2014,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2033,7 +2033,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2052,7 +2052,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 9,
@@ -2126,7 +2126,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -2155,7 +2155,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2174,7 +2174,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page vide",
 "ats": [],
 "count": 0,
@@ -2193,7 +2193,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [
 "hibob.com"
@@ -2214,7 +2214,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2233,7 +2233,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2252,7 +2252,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -2271,7 +2271,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (RemoteDisconnected)",
 "ats": [],
 "count": 0,
@@ -2290,7 +2290,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2309,7 +2309,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -2328,7 +2328,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -2347,7 +2347,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2366,7 +2366,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -2395,7 +2395,7 @@
 "jobs": 1,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 1,
@@ -2421,7 +2421,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2440,7 +2440,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2459,7 +2459,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2478,7 +2478,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2497,7 +2497,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (HTTPError)",
 "ats": [],
 "count": 0,
@@ -2526,7 +2526,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -2545,7 +2545,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -2564,7 +2564,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -2593,7 +2593,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -2612,7 +2612,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [
 "talent-soft"
@@ -2633,7 +2633,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -2652,7 +2652,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "inaccessible (URLError)",
 "ats": [],
 "count": 0,
@@ -2671,7 +2671,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2690,7 +2690,7 @@
 "jobs": 2,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2706,10 +2706,10 @@
 "url": "https://www.bnpparibas-am.com/en/why-join-us/",
 "email": "",
 "note": "",
-"jobs": 5,
+"jobs": 4,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -2728,7 +2728,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -2747,7 +2747,7 @@
 "jobs": 1,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -2766,7 +2766,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2785,7 +2785,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2804,7 +2804,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2823,7 +2823,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2842,7 +2842,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2861,7 +2861,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "ok",
 "ats": [],
 "count": 0,
@@ -2890,7 +2890,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,
@@ -2909,7 +2909,7 @@
 "jobs": 0,
 "auto": false,
 "watch": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "status": "page dynamique (offres chargées par script)",
 "ats": [],
 "count": 0,

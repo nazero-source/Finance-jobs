@@ -1477,12 +1477,26 @@
 "lat": 48.8251,
 "lon": 2.2735
 },
+"Istanbul Turkey": {
+"cc": "IT",
+"city": "Arona",
+"country": "Italy",
+"lat": 45.7581,
+"lon": 8.5579
+},
 "Istanbul Turkey, Türkiye": {
 "cc": "TR",
 "city": "Istanbul",
 "country": "Turkey",
 "lat": 41.0171,
 "lon": 28.9463
+},
+"Istanbul, Turkiye": {
+"cc": "TR",
+"city": "Istanbul",
+"country": "Turkey",
+"lat": 41.0064,
+"lon": 28.9759
 },
 "Istanbul, Türkiye": {
 "cc": "TR",
@@ -2127,6 +2141,13 @@
 "country": "United States",
 "lat": 38.7605,
 "lon": -92.5618
+},
+"Montreal": {
+"cc": "CA",
+"city": "Montreal",
+"country": "Canada",
+"lat": 45.5032,
+"lon": -73.5698
 },
 "Montreal, Canada": {
 "cc": "CA",
@@ -2785,6 +2806,13 @@
 "lat": 24.6389,
 "lon": 46.716
 },
+"Rouen": {
+"cc": "FR",
+"city": "Rouen",
+"country": "France",
+"lat": 49.4405,
+"lon": 1.094
+},
 "Royaume-Uni": {
 "cc": "GB",
 "city": "Royaume-Uni",
@@ -3077,6 +3105,13 @@
 "country": "China",
 "lat": 31.2313,
 "lon": 121.47
+},
+"Shenandoah, TX": {
+"cc": "US",
+"city": "Shenandoah",
+"country": "United States",
+"lat": 30.1802,
+"lon": -95.4558
 },
 "Simi Valley, CA": {
 "cc": "US",
