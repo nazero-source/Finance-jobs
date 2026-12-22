@@ -125,7 +125,6 @@ RECRUITEE = [
     ("IK Partners", "pe", "ikpartners"),
     ("Egeria", "pe", "egeria"),
     ("PAI Partners", "pe", "paipartners"),
-    ("BC Partners", "pe", "bcpartners"),
     ("Eight Advisory", "boutique", "8advisory"),
 ]
 
@@ -154,7 +153,7 @@ PERSONIO = [
 TEAMTAILOR = [
     ("Kepler Cheuvreux", "boutique", "keplercheuvreux.teamtailor.com"),
     ("Antin Infrastructure Partners", "infra", "antininfrastructurepartners-1655458195.teamtailor.com"),
-    ("CFG Bank", "bank", "carrieres.cfgbank.com"),
+    ("CFG Bank", "bank", "candidats.cfgbank.com"),
     ("Photosol", "infra", "photosol.teamtailor.com"),
     ("CVE", "infra", "jobs.cvegroup.com"),
     ("Zenobe", "infra", "careers.zenobe.com"),

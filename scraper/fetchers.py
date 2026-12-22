@@ -8,20 +8,49 @@ TODAY = dt.date.today()
 
 import threading
 _WD_LOCK, _WD_LAST = threading.Lock(), [0.0]
-WD_INTERVAL = 0.6          # Workday limite le débit par adresse : une requête toutes les 0,6 s, toutes banques confondues
-
-
-def _throttle(url):
-    if "myworkday" not in url and "/wday/cxs/" not in url:
-        return
-    with _WD_LOCK:
-        wait = _WD_LAST[0] + WD_INTERVAL - time.time()
-        if wait > 0:
-            time.sleep(wait)
-        _WD_LAST[0] = time.time()
-
-
+# Workday limite le débit par adresse, toutes banques confondues : on espace les requêtes, et on ralentit encore à chaque refus
+WD_INTERVAL, WD_INTERVAL_MAX = 1.5, 4.0
+WD_BUDGET = 40 * 60        # temps maximal pour lire les listes Workday (le job GitHub est coupé à 90 min)
+WD_BUDGET_DETAILS = 12 * 60   # puis pour lire le détail des offres retenues
+_WD = {"interval": WD_INTERVAL, "pause_until": 0.0, "start": None, "budget": WD_BUDGET}
 _WD_429 = {}               # hôte Workday -> nombre de refus « trop de requêtes » d'affilée
+WD_PARTIAL = set()         # (tenant, site) lus seulement en partie
+
+
+def _wd_wait():
+    """Attend son tour. Renvoie False si le temps réservé à Workday est écoulé."""
+    with _WD_LOCK:
+        now = time.time()
+        if _WD["start"] is None:
+            _WD["start"] = now
+        go = max(now, _WD_LAST[0] + _WD["interval"], _WD["pause_until"])
+        if go - _WD["start"] > _WD["budget"]:
+            return False
+        time.sleep(go - now)
+        _WD_LAST[0] = time.time()
+        return True
+
+
+def _wd_refused(host, retry_after):
+    """Refus 429 : toutes les requêtes Workday font une pause, puis reprennent plus lentement."""
+    with _WD_LOCK:
+        _WD_429[host] = _WD_429.get(host, 0) + 1
+        _WD["interval"] = min(WD_INTERVAL_MAX, _WD["interval"] * 1.25)
+        _WD["pause_until"] = max(_WD["pause_until"], time.time() + min(120, retry_after or 20))
+
+
+def wd_details():
+    """Les listes sont lues : on réserve un temps à part pour le détail des offres Workday."""
+    with _WD_LOCK:
+        _WD_429.clear()
+        _WD.update(start=None, budget=WD_BUDGET_DETAILS)
+
+
+def wd_second_chance():
+    """Avant de réessayer les banques refusées : on oublie les refus et on laisse retomber le compteur de Workday."""
+    with _WD_LOCK:
+        _WD_429.clear()
+        _WD["pause_until"] = max(_WD["pause_until"], time.time() + 120)
 
 
 def http(url, data=None, timeout=30, tries=4):
@@ -37,7 +66,8 @@ def http(url, data=None, timeout=30, tries=4):
         data = json.dumps(data).encode()
     for attempt in range(tries):
         try:
-            _throttle(url)
+            if wd and not _wd_wait():
+                raise urllib.error.HTTPError(url, 429, "Workday : temps imparti écoulé (passage suivant)", None, None)
             req = urllib.request.Request(url, data=data, headers=headers)
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 res = json.load(r)
@@ -45,16 +75,19 @@ def http(url, data=None, timeout=30, tries=4):
                     _WD_429[host] = 0
                 return res
         except urllib.error.HTTPError as e:
+            try:
+                ra = int((e.headers or {}).get("Retry-After") or 0)
+            except ValueError:
+                ra = 0
             if e.code == 429 and wd:
-                _WD_429[host] = _WD_429.get(host, 0) + 1
+                if "temps imparti" in str(e.reason):
+                    raise
+                _wd_refused(host, ra)
             if e.code not in (429, 500, 502, 503, 504) or attempt == tries - 1:
                 raise
             if e.code == 429:      # trop de requêtes : on attend ce que le serveur demande (ou de plus en plus longtemps)
-                try:
-                    ra = int(e.headers.get("Retry-After") or 0)
-                except ValueError:
-                    ra = 0
-                time.sleep(min(30, ra or 8 * (attempt + 1)))
+                if not wd:             # pour Workday, la pause commune est gérée par _wd_wait
+                    time.sleep(min(30, ra or 8 * (attempt + 1)))
                 continue
         except (urllib.error.URLError, ConnectionError, TimeoutError, OSError):
             if attempt == tries - 1:
@@ -104,6 +137,7 @@ def workday(name, etype, host, tenant, site, mode):
     seen, out = set(), []
     terms = [""] if mode == "all" else WD_TERMS
     errors = 0
+    WD_PARTIAL.discard((tenant, site))
     for term in terms:
         offset, maxn, total = 0, (400 if mode == "all" else 60), None
         while offset < maxn:
@@ -111,8 +145,9 @@ def workday(name, etype, host, tenant, site, mode):
                 d = http(f"{api}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term})
             except Exception:
                 errors += 1
-                if not out and errors >= 3:
+                if not out and (errors >= 3 or term == terms[-1]):
                     raise          # rien du tout : la source est vraiment en panne
+                WD_PARTIAL.add((tenant, site))
                 break              # sinon on garde ce qui a déjà été lu
             posts = d.get("jobPostings") or []
             for p in posts:

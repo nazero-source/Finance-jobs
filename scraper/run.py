@@ -80,13 +80,35 @@ def fetch_all():
             return label, res, None, time.time() - t
         except Exception as e:
             return label, [], f"{type(e).__name__}: {e}", time.time() - t
-    with cf.ThreadPoolExecutor(8) as ex:
-        for label, res, err, secs in ex.map(run, sources()):
-            report[label] = {"fetched": len(res), "error": err, "seconds": round(secs, 1)}
-            print(f"{label:55s} {len(res):5d} {'ERREUR ' + err if err else ''}", flush=True)
-            for j in res:
-                j["_src"] = label
-            raw.extend(res)
+    # Workday tourne à part, lentement : d'abord les fonds et boutiques (peu de requêtes), puis les grandes banques
+    srcs = sources()
+    wd = sorted((x for x in srcs if x[1] is F.workday), key=lambda x: x[2][5] != "all")
+    others = [x for x in srcs if x[1] is not F.workday]
+
+    def run_workday():
+        with cf.ThreadPoolExecutor(2) as ex:
+            res = {x[0]: r for x, r in zip(wd, ex.map(run, wd))}
+        refused = [x for x in wd if res[x[0]][2] and "429" in res[x[0]][2]]
+        if refused:
+            print(f"Workday : second essai pour {len(refused)} source(s) refusée(s)", flush=True)
+            F.wd_second_chance()
+            for x in refused:
+                res[x[0]] = run(x)
+        return list(res.values())
+
+    with cf.ThreadPoolExecutor(9) as ex:
+        fut = ex.submit(run_workday)
+        results = list(ex.map(run, others))
+        results = fut.result() + results
+    partial = {x[0] for x in wd if (x[2][3], x[2][4]) in F.WD_PARTIAL}
+    for label, res, err, secs in results:
+        report[label] = {"fetched": len(res), "error": err, "seconds": round(secs, 1)}
+        if label in partial and not err:
+            report[label]["partial"] = True
+        print(f"{label:55s} {len(res):5d} {'ERREUR ' + err if err else '(partiel)' if label in partial else ''}", flush=True)
+        for j in res:
+            j["_src"] = label
+        raw.extend(res)
     return raw, report
 
 
@@ -177,6 +199,7 @@ def main():
     cand = [j for j in cand if keep_agg(j)]
     print(f"\n{len(raw)} offres brutes, {len(cand)} après filtre titre", flush=True)
 
+    F.wd_details()
     with cf.ThreadPoolExecutor(12) as ex:
         kept = [j for j in ex.map(enrich, cand) if j]
     # Offres d'agrégateurs : retrouver le lien direct sur le site carrière, écarter les offres douteuses
@@ -244,7 +267,7 @@ def main():
         x["salary"] = {"text": fmt(s_), "estimated": s_["estimated"], "basis": s_["basis"]} if s_ else None
 
     # Si une source a planté, on garde ses anciennes offres plutôt que de les perdre
-    failed = {lbl for lbl, r in report.items() if r["error"]}
+    failed = {lbl for lbl, r in report.items() if r["error"] or r.get("partial")}
     if failed:
         kept_ids = {x["id"] for x in jobs}
         failed_employers = {lbl.split(" · ")[1] if " · " in lbl else lbl for lbl in failed}
