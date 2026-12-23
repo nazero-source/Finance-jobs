@@ -523,6 +523,13 @@
 "lon": 9.1953
 },
 "Calgary, 888 3rd Street SW, Canada": null,
+"Calgary, AB, CAN": {
+"cc": "CA",
+"city": "Calgary",
+"country": "Canada",
+"lat": 51.0414,
+"lon": -114.0177
+},
 "Calgary, AB, CAN, Canada": null,
 "Calgary, AB, Canada": {
 "cc": "CA",
@@ -1878,6 +1885,13 @@
 "lat": 31.1728,
 "lon": -7.3362
 },
+"MONTREAL, QC, CAN": {
+"cc": "CA",
+"city": "Mount Royal",
+"country": "Canada",
+"lat": 45.5137,
+"lon": -73.6339
+},
 "MONTREAL, QC, CAN, Canada": null,
 "MONTRÉAL, Quebec, Canada": {
 "cc": "CA",
@@ -2121,6 +2135,13 @@
 "lon": 139.7515
 },
 "Minneapolis, MN": {
+"cc": "US",
+"city": "Minneapolis",
+"country": "United States",
+"lat": 44.9773,
+"lon": -93.2655
+},
+"Minneapolis, MN, USA": {
 "cc": "US",
 "city": "Minneapolis",
 "country": "United States",
@@ -3061,6 +3082,13 @@
 "lon": 42.3528
 },
 "Seattle, WA": {
+"cc": "US",
+"city": "Seattle",
+"country": "United States",
+"lat": 47.6038,
+"lon": -122.3301
+},
+"Seattle, WA, USA": {
 "cc": "US",
 "city": "Seattle",
 "country": "United States",
