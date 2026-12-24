@@ -891,6 +891,13 @@
 "lat": 19.4326,
 "lon": -99.1332
 },
+"Dakar, Senegal": {
+"cc": "SN",
+"city": "Dakar",
+"country": "Senegal",
+"lat": 14.6934,
+"lon": -17.4479
+},
 "Dallas": {
 "cc": "US",
 "city": "Dallas",
