@@ -941,6 +941,13 @@
 "lat": 33.467,
 "lon": -117.6981
 },
+"Delray Beach, FL": {
+"cc": "US",
+"city": "Delray Beach",
+"country": "United States",
+"lat": 26.4615,
+"lon": -80.0728
+},
 "Denver, CO": {
 "cc": "US",
 "city": "Denver",
