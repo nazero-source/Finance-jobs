@@ -16,6 +16,7 @@
 "lon": -0.0221
 },
 "2121 N. Pearl Street, United States, TX": null,
+"4 CALLE DE MARÍA DE MOLINA, 4TH FLOOR:MADRID": null,
 "745 THURLOW ST:VANCOUVER, Canada": {
 "cc": "CA",
 "city": "Vancouver",
@@ -522,6 +523,7 @@
 "lat": 45.4655,
 "lon": 9.1953
 },
+"Calgary, 888 3rd Street SW": null,
 "Calgary, 888 3rd Street SW, Canada": null,
 "Calgary, AB, CAN": {
 "cc": "CA",
@@ -1611,6 +1613,13 @@
 "country": "Malaysia",
 "lat": 3.2303,
 "lon": 101.6284
+},
+"Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia": {
+"cc": "MY",
+"city": "Kuala Lumpur",
+"country": "Malaysia",
+"lat": 3.1408,
+"lon": 101.6939
 },
 "Kuala Lumpur, Malaysia": {
 "cc": "MY",
