@@ -810,3 +810,5 @@ mark.ph { background: #ffe58a; color: inherit; border-radius: 3px; padding: 0 .1
 .wlist i.nw { background: color-mix(in srgb, var(--accent-2) 30%, transparent); color: color-mix(in srgb, var(--accent-2) 50%, var(--text)); }
 .wlist i.jr { background: var(--accent-soft); color: var(--accent); }
 #targetZone .hot.on, #targetZone .hot { font-weight: 700; }
+.filter-note { display: flex; align-items: center; justify-content: space-between; gap: .8rem; flex-wrap: wrap; background: var(--warn-soft); color: var(--text); border: 1px solid color-mix(in srgb, var(--warn) 35%, transparent); border-radius: 14px; padding: .6rem .9rem; margin-bottom: .7rem; font-size: .88rem; }
+.filter-note[hidden] { display: none; }

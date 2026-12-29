@@ -168,7 +168,7 @@ function saveFilters() {
 function restoreFilters() {
   const f = store.get("fjr_filters2", null); if (!f) return;
   f.cats.forEach(c => S.cats.add(c)); S.level = f.level || ""; S.zone = f.zone ?? "";
-  for (const k of ["region", "country", "employer", "etype", "since", "sort"]) if (f[k] && [...$("#" + k).options].some(o => o.value === f[k])) $("#" + k).value = f[k];
+  for (const k of ["region", "country", "employer", "etype", "sort"]) if (f[k] && [...$("#" + k).options].some(o => o.value === f[k])) $("#" + k).value = f[k];
   S.region = $("#region").value;
 }
 function match(j, skip) {
@@ -211,6 +211,12 @@ function apply() {
   const nf = S.cats.size + (S.level ? 1 : 0) + (S.zone ? 1 : 0) + ["#region", "#country", "#employer", "#etype", "#since"].filter(x => $(x).value).length;
   $("#activeCount").textContent = ["#region", "#country", "#employer", "#etype", "#since"].filter(x => $(x).value).length || "";
   $("#count").textContent = `${S.filtered.length} résultat${S.filtered.length > 1 ? "s" : ""}${nf ? " · filtres actifs" : ""}`;
+  const hidden = S.data.jobs.length - S.filtered.length;
+  let fb = $("#filterNote");
+  if (!fb) { fb = document.createElement("div"); fb.id = "filterNote"; fb.className = "filter-note"; $("#list").before(fb); }
+  fb.hidden = !(nf || $("#q").value.trim()) || hidden <= 0;
+  fb.innerHTML = `<span>Tes filtres masquent <b>${hidden}</b> offre${hidden > 1 ? "s" : ""} sur ${S.data.jobs.length}.</span><button class="btn small" id="showAll">Tout afficher</button>`;
+  $("#showAll").onclick = () => { $("#q").value = ""; $("#reset").click(); };
   $("#freshBtn")?.classList.toggle("on", $("#since").value === "visit" || $("#since").value === "1");
   S.shown = PAGE; saveFilters(); renderChips(); renderKpis(); renderList();
   document.dispatchEvent(new CustomEvent("fjr:filtered"));
