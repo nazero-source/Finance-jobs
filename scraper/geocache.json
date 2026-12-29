@@ -380,6 +380,13 @@
 "lat": 48.9148,
 "lon": 2.2675
 },
+"Bolton, Greater Manchester": {
+"cc": "GB",
+"city": "Bolton",
+"country": "United Kingdom",
+"lat": 53.5783,
+"lon": -2.43
+},
 "Bordeaux": {
 "cc": "FR",
 "city": "Bordeaux",
