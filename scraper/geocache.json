@@ -1685,6 +1685,13 @@
 "lat": 43.5293,
 "lon": 1.53
 },
+"Ladera Ranch, CA": {
+"cc": "US",
+"city": "Ladera Ranch",
+"country": "United States",
+"lat": 33.5512,
+"lon": -117.6443
+},
 "Lafayette, LA": {
 "cc": "US",
 "city": "Lafayette",
@@ -2524,6 +2531,13 @@
 "lat": 42.703,
 "lon": -71.1309
 },
+"North Charleston, SC": {
+"cc": "US",
+"city": "North Charleston",
+"country": "United States",
+"lat": 32.8546,
+"lon": -79.9748
+},
 "North Chicago, IL": {
 "cc": "US",
 "city": "North Chicago",
@@ -3126,6 +3140,13 @@
 "lon": -122.3301
 },
 "Seattle, WA, USA, United States": null,
+"Semmes, AL": {
+"cc": "US",
+"city": "Semmes",
+"country": "United States",
+"lat": 30.7787,
+"lon": -88.2588
+},
 "Seoul (MKOF/KPCF/MAIF)": null,
 "Seoul, South Korea": {
 "cc": "KR",
