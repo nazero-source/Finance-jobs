@@ -509,6 +509,13 @@
 "lat": 61.0667,
 "lon": -107.9917
 },
+"CHARLOTTE, NC": {
+"cc": "US",
+"city": "Charlotte",
+"country": "United States",
+"lat": 35.2272,
+"lon": -80.8431
+},
 "CHARLOTTE, NC, United States": {
 "cc": "US",
 "city": "Charlotte",
@@ -1948,6 +1955,13 @@
 },
 "Madison Ave Corp": null,
 "Madison Ave Corp, United States": null,
+"Madison, OH": {
+"cc": "US",
+"city": "Madison County",
+"country": "United States",
+"lat": 39.8868,
+"lon": -83.3937
+},
 "Madison, WI": {
 "cc": "US",
 "city": "Madison",
@@ -2343,6 +2357,13 @@
 "country": "Germany",
 "lat": 48.1371,
 "lon": 11.5754
+},
+"NEW YORK, NY": {
+"cc": "US",
+"city": "New York",
+"country": "United States",
+"lat": 40.7127,
+"lon": -74.006
 },
 "NEW YORK, NY, United States": {
 "cc": "US",
@@ -3487,6 +3508,13 @@
 "lon": -95.5047
 },
 "Tianjin Exchange Tower 2": null,
+"Tokyo": {
+"cc": "JP",
+"city": "Tokyo",
+"country": "Japan",
+"lat": 35.6769,
+"lon": 139.7639
+},
 "Tokyo, Japan": {
 "cc": "JP",
 "city": "Tokyo",
